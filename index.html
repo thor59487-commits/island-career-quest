@@ -8,7 +8,8 @@
 </style>
 <style>
 .hero{background:linear-gradient(115deg,#d5dfbb,#f4e8c9 60%,#e7d6ab)}
-.hero-slideshow{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.shell{isolation:isolate}
+.hero-slideshow{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .hero-photo{position:absolute;inset:-4%;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;filter:brightness(.48) saturate(.72);transform:scale(1);transition:opacity 1.4s ease;animation:photoBreath 15s ease-in-out infinite;will-change:transform}
 .hero-photo.is-visible{opacity:1}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(230,237,210,.64),rgba(245,234,205,.56) 57%,rgba(227,233,207,.46));pointer-events:none}
